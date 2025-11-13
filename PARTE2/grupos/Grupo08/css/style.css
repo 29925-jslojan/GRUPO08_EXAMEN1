@@ -1,0 +1,288 @@
+body {
+    font-family: 'Nunito', sans-serif;
+}
+
+.rounded, .rounded-circle, .rounded-pill, .card, .dropdown-menu, .form-control, .btn, .sidebar, .bg-white, .sticky-footer {
+    border-radius: 0 !important;
+}
+
+.shadow, .shadow-sm, .shadow-lg, .topbar {
+    box-shadow: none !important;
+}
+
+.btn, .sidebar .nav-item .nav-link, .sidebar .sidebar-brand, 
+h1, h2, h3, h4, h5, h6, pre {
+    font-family: 'Roboto Mono', monospace;
+}
+
+.bg-gradient-primary {
+    background-color: #000 !important;
+    background-image: none !important;
+}
+
+.sidebar-dark .nav-item .nav-link {
+    color: #ccc; 
+}
+.sidebar-dark .nav-item.active .nav-link {
+    color: #fff;
+    font-weight: 700;
+    background-color: #333; 
+}
+.sidebar-dark .sidebar-brand {
+     color: #fff;
+}
+.sidebar-dark .sidebar-divider {
+    border-top: 1px solid #333;
+}
+
+.btn-primary {
+     background-color: #000 !important;
+     border-color: #000 !important;
+     color: #FFF !important;
+}
+.btn-primary:hover {
+     background-color: #333 !important;
+     border-color: #333 !important;
+}
+
+.navbar-center, .navbar-center .navbar-text {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #000 !important; 
+    line-height: 4.375rem; 
+    padding-top: 2px;
+    font-family: 'Roboto Mono', monospace; 
+}
+
+.content-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border: 1px solid #000; 
+}
+
+.content-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.25) !important; 
+}
+
+.content-card .card-title,
+.content-card h2,
+.content-card h5 { 
+    color: #4e73df;
+    font-weight: 700;
+    font-family: 'Nunito', sans-serif; 
+}
+
+.content-card ul {
+    list-style: none; 
+    padding-left: 10px;
+}
+
+.content-card ul li {
+    position: relative;
+    padding-left: 30px; 
+    margin-bottom: 0.75rem; 
+    font-size: 1rem;
+    color: #000; 
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700; 
+}
+
+.content-card ul li::before {
+    content: '\f00c'; 
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 4px;
+    color: #000; 
+}
+
+.topbar .nav-item .nav-link {
+    color: #000; 
+}
+.topbar .nav-item .nav-link .small {
+    color: #000 !important; 
+    font-weight: 700; 
+}
+.topbar .nav-item .nav-link:hover,
+.topbar .nav-item .nav-link:hover .small {
+    color: #5a5a5a; 
+}
+
+.container-fluid .text-center .h1 {
+    font-family: 'Roboto Mono', monospace !important;
+    color: #000000 !important; 
+}
+.container-fluid .text-center .lead {
+    color: #858796; 
+}
+
+.container-fluid > h1.h3 {
+    text-align: center !important;
+    color: #000000 !important; 
+    font-family: 'Roboto Mono', monospace !important;
+    text-transform: uppercase;
+}
+
+.card-header h6 {
+    color: #000000 !important; 
+    font-weight: 700 !important;
+    font-family: 'Roboto Mono', monospace !important;
+}
+
+.ejemplo-interactivo,
+.ejercicio-contenido {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 4px;
+    border: 1px solid #e3e6f0;
+    margin-top: 15px;
+}
+
+pre {
+    background-color: #282c34;
+    color: #abb2bf;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.9rem;
+}
+
+code.language-html {
+    color: #e06c75;
+}
+
+.iframe-ejercicio {
+    width: 100%;
+    min-height: 500px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.img-ejemplo {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #e3e6f0;
+}
+
+.video-responsive {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.video-responsive video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-ejecutar {
+    background-color: #282c34; 
+    color: #fff;
+    border: 1px solid #3a3f4b;
+    margin-top: 10px;
+    margin-bottom: 0;
+    padding: 8px 15px;
+    border-radius: 4px 4px 0 0;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.btn-ejecutar i {
+    margin-right: 8px;
+}
+
+.btn-ejecutar:hover {
+    background-color: #3a3f4b;
+    color: #fff;
+}
+
+.ejecucion-code-block {
+    background-color: #ffffff;
+    padding: 20px 20px 15px 20px;
+    border-radius: 0 0 4px 4px;
+    border: 1px solid #e3e6f0;
+    margin-top: 0;
+    margin-bottom: 25px;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.05);
+    border-top: 1px solid #ddd;
+    border-left: 3px solid #4e73df;
+}
+
+.content-card .card-header .btn {
+    min-width: 180px;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-card .card-header .btn i {
+    margin-right: 8px;
+}
+
+.ejecucion-code-block .ejecucion-titulo {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.8rem;
+    color: #4e73df;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.ejecucion-code-block .badge,
+.ejecucion-code-block .btn {
+    margin: 5px 5px 5px 0; 
+}
+
+.nav-temas {
+    border-bottom: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.nav-temas .nav-link {
+    border: 1px solid #ddd;
+    background-color: #f8f9fa;
+    color: #4e73df;
+    font-family: 'Roboto Mono', monospace;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 4px;
+    text-align: center;
+    flex: 1 1 200px;
+    transition: all 0.2s ease;
+}
+
+.nav-temas .nav-link:hover {
+    background-color: #f1f3f5;
+    border-color: #ccc;
+    transform: translateY(-2px);
+}
+
+.nav-temas .nav-link.active {
+    background-color: #4e73df;
+    color: #fff;
+    border-color: #4e73df;
+    box-shadow: 0 4px 10px rgba(78, 115, 223, 0.3);
+    transform: translateY(-2px);
+}
